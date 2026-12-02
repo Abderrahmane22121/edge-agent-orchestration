@@ -1,0 +1,17 @@
+# Rust
+target/
+# Go
+/bin/
+*.exe
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+# UPPAAL / misc
+*.log
+.DS_Store
+.idea/
+.vscode/
+# Large experiment data (keep summaries, not raw dumps)
+experiments/data/raw/
